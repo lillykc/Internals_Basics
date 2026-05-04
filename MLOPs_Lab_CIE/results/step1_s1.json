@@ -1,0 +1,22 @@
+{
+    "experiment_name": "ultratrack-ball-speed-kmph",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 6.892512824980054,
+            "rmse": 8.453812729090362,
+            "r2": 0.5118447110961116,
+            "mape": 6.871289774970532
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 12.074714116992762,
+            "rmse": 13.10858191314722,
+            "r2": -0.17371911501319004,
+            "mape": 12.482873875701376
+        }
+    ],
+    "best_model": "LinearRegression",
+    "best_metric_name": "mae",
+    "best_metric_value": 6.892512824980054
+}

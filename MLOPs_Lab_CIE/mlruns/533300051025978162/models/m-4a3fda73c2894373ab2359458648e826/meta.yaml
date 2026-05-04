@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Bhavana K C/OneDrive/Desktop/Internals_Basics/MLOPs_Lab_CIE/mlruns/533300051025978162/models/m-4a3fda73c2894373ab2359458648e826/artifacts
+creation_timestamp: 1777869529034
+experiment_id: '533300051025978162'
+last_updated_timestamp: 1777869542991
+model_id: m-4a3fda73c2894373ab2359458648e826
+model_type: null
+name: LinearRegression
+source_run_id: cb2c61024ec049f6b7cec1cd45004207
+status: 2
+status_message: null

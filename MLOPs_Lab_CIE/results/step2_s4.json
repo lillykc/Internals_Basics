@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/health",
+  "predict_endpoint": "/score",
+  "port": 8500,
+  "health_response": {
+    "alive": true,
+    "service": "UltraTrack ball_speed_kmph API"
+  },
+  "test_input": {
+    "release_angle": 21.1,
+    "spin_rate_rpm": 1335,
+    "air_density": 1.2,
+    "pitch_type_index": 3
+  },
+  "prediction": 119.28084840073778
+}

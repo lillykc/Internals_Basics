@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Bhavana K C/OneDrive/Desktop/Internals_Basics/MLOPs_Lab_CIE/mlruns/533300051025978162/0ee7dc51d06a4c5aae7be5796ba603a7/artifacts
+end_time: 1777869550089
+entry_point_name: ''
+experiment_id: '533300051025978162'
+lifecycle_stage: active
+run_id: 0ee7dc51d06a4c5aae7be5796ba603a7
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777869543035
+status: 3
+tags: []
+user_id: Bhavana K C

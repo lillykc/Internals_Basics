@@ -1,0 +1,23 @@
+{
+    "total_predictions": 2,
+    "mean_prediction": 101.3898846119805,
+    "drift_detected": false,
+    "alerts": [
+        {
+            "feature": "release_angle",
+            "train_mean": 28.247999999999998,
+            "live_mean": 27.5,
+            "shift": 0.7479999999999976,
+            "threshold": 8.34,
+            "status": "OK"
+        },
+        {
+            "feature": "spin_rate_rpm",
+            "train_mean": 1629.36,
+            "live_mean": 1610.5,
+            "shift": 18.8599999999999,
+            "threshold": 747.8,
+            "status": "OK"
+        }
+    ]
+}

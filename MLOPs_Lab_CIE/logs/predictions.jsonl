@@ -1,0 +1,2 @@
+{"timestamp": "2026-05-04 11:15:09.988720", "input": {"release_angle": 21.1, "spin_rate_rpm": 1335, "air_density": 1.2, "pitch_type_index": 3}, "prediction": 119.28084840073778}
+{"timestamp": "2026-05-04 11:18:00.710679", "input": {"release_angle": 33.9, "spin_rate_rpm": 1886, "air_density": 1.2, "pitch_type_index": 1}, "prediction": 83.49892082322322}

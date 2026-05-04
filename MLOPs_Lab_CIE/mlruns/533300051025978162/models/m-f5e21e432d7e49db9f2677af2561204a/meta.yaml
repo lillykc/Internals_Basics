@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Bhavana K C/OneDrive/Desktop/Internals_Basics/MLOPs_Lab_CIE/mlruns/533300051025978162/models/m-f5e21e432d7e49db9f2677af2561204a/artifacts
+creation_timestamp: 1777869543454
+experiment_id: '533300051025978162'
+last_updated_timestamp: 1777869550084
+model_id: m-f5e21e432d7e49db9f2677af2561204a
+model_type: null
+name: GradientBoosting
+source_run_id: 0ee7dc51d06a4c5aae7be5796ba603a7
+status: 2
+status_message: null
